@@ -10,4 +10,4 @@
 </div>
 
 Optimal DirectX 12, Vulkan, and high-FPS launch options generator for Steam games
-         
+          
